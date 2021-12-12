@@ -2,7 +2,7 @@
 
 `chnetns` is an alias for `ip netns exec`. You need root privilege to use it. 
 
-## Usage
+### Usage
 
  * `chnetns foo bar`: run `bar` in `foo` netns
  * `chnetns foo bash`: get a shell in `foo` netns
