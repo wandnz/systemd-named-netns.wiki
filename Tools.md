@@ -1,5 +1,3 @@
-# Tools
-
 ## chnetns
 
 `chnetns` is an alias for `ip netns exec`. You need root privilege to use it. 
